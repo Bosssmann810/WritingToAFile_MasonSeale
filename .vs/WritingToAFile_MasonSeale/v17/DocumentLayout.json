@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\mason unity\\WritingToAFile_MasonSeale\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27AE7A46-D3B9-4647-9FC3-6EDF7BE90529}|WritingToAFile_MasonSeale\\WritingToAFile_MasonSeale.csproj|c:\\mason unity\\writingtoafile_masonseale\\writingtoafile_masonseale\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27AE7A46-D3B9-4647-9FC3-6EDF7BE90529}|WritingToAFile_MasonSeale\\WritingToAFile_MasonSeale.csproj|solutionrelative:writingtoafile_masonseale\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27AE7A46-D3B9-4647-9FC3-6EDF7BE90529}|WritingToAFile_MasonSeale\\WritingToAFile_MasonSeale.csproj|C:\\mason unity\\WritingToAFile_MasonSeale\\writingtoafile_masonseale\\data.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27AE7A46-D3B9-4647-9FC3-6EDF7BE90529}|WritingToAFile_MasonSeale\\WritingToAFile_MasonSeale.csproj|solutionrelative:writingtoafile_masonseale\\data.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "data.txt",
+              "DocumentMoniker": "C:\\mason unity\\WritingToAFile_MasonSeale\\WritingToAFile_MasonSeale\\data.txt",
+              "RelativeDocumentMoniker": "WritingToAFile_MasonSeale\\data.txt",
+              "ToolTip": "C:\\mason unity\\WritingToAFile_MasonSeale\\WritingToAFile_MasonSeale\\data.txt",
+              "RelativeToolTip": "WritingToAFile_MasonSeale\\data.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-28T17:59:07.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\mason unity\\WritingToAFile_MasonSeale\\WritingToAFile_MasonSeale\\Program.cs",
+              "RelativeDocumentMoniker": "WritingToAFile_MasonSeale\\Program.cs",
+              "ToolTip": "C:\\mason unity\\WritingToAFile_MasonSeale\\WritingToAFile_MasonSeale\\Program.cs",
+              "RelativeToolTip": "WritingToAFile_MasonSeale\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowCsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:40:15.518Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

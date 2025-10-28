@@ -1,0 +1,9 @@
+C:\mason unity\WritingToAFile_MasonSeale\WritingToAFile_MasonSeale\bin\Debug\WritingToAFile_MasonSeale.exe.config
+C:\mason unity\WritingToAFile_MasonSeale\WritingToAFile_MasonSeale\bin\Debug\WritingToAFile_MasonSeale.exe
+C:\mason unity\WritingToAFile_MasonSeale\WritingToAFile_MasonSeale\bin\Debug\WritingToAFile_MasonSeale.pdb
+C:\mason unity\WritingToAFile_MasonSeale\WritingToAFile_MasonSeale\obj\Debug\WritingToAFile_MasonSeale.csproj.AssemblyReference.cache
+C:\mason unity\WritingToAFile_MasonSeale\WritingToAFile_MasonSeale\obj\Debug\WritingToAFile_MasonSeale.csproj.CoreCompileInputs.cache
+C:\mason unity\WritingToAFile_MasonSeale\WritingToAFile_MasonSeale\obj\Debug\WritingToAFile_MasonSeale.exe
+C:\mason unity\WritingToAFile_MasonSeale\WritingToAFile_MasonSeale\obj\Debug\WritingToAFile_MasonSeale.pdb
+C:\mason unity\WritingToAFile_MasonSeale\WritingToAFile_MasonSeale\obj\Debug\WritingToAFile_MasonSeale.exe.config
+C:\mason unity\WritingToAFile_MasonSeale\WritingToAFile_MasonSeale\bin\Debug\data.txt
